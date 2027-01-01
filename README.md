@@ -1,4 +1,23 @@
-# Clover Lab 0.0.8rc2 · Start Tandem
+# Clover Lab
+
+Compare local models on Windows with a Python and Qt workbench. Inspect the exact request, compare time to first token with time to first visible answer, and test how a model responds to a corrected fact.
+
+[Download 0.0.8rc2](Clover-Lab-0.0.8rc2.zip) ? [Browse Python source](src/clover_lab) ? [Tests](tests) ? [Five-turn benchmark](BENCHMARK.md) ? [Earlier builds](HISTORY.md)
+
+![Clover Lab in scripted practice mode](clover-response.png)
+
+*Practice mode uses a temporary scripted server. No live model produced this response.*
+
+## Explore the code
+
+- [Request planning](src/clover_lab/core/planning.py) handles context budgets.
+- [Tandem launch controls](src/clover_lab/backends/tandem.py) configure the local server.
+- [Stream tests](tests/test_stream_guards.py) exercise incomplete or inconsistent replies.
+
+For a first run, use the current ZIP or download the repository and open the extracted folder containing RUN_CLOVER_WINDOWS.bat. For a model-free walkthrough use TRY_PRACTICE.bat after setup.
+
+## Windows setup and controls
+
 
 Windows source candidate · 30 December 2026
 
@@ -7,7 +26,7 @@ Windows source candidate · 30 December 2026
 ## First launch with Qwen4
 
 1. Close the previous Clover window and extract the whole ZIP to a separate writable folder. Keep your working version.
-2. Open **Clover-Tandem** and double-click **RUN_CLOVER_WINDOWS.bat**. It loads the new source using the dependencies in this folder's virtual environment or in `C:\Clover\.venv`. If neither is available, run **SETUP_WINDOWS.bat** here once with Windows Python 3.11 or newer.
+2. Open the extracted project folder and double-click **RUN_CLOVER_WINDOWS.bat**. It loads the new source using the dependencies in this folder's virtual environment or in `C:\Clover\.venv`. If neither is available, run **SETUP_WINDOWS.bat** here once with Windows Python 3.11 or newer.
 3. Check the title says **0.0.8rc2**. On the normal workbench, click **Start Tandem…** at the top. If you are already connected, disconnect or unload first. Practice has no launcher.
 4. Leave **Qwen4 standard** selected. Check the server path, or use **Choose server…** to select your trusted `tandem-server.exe`. Use **Choose GGUF…** for the main Qwen4-35B-A3B IQ4_XS file. For a split set, select **00001** and keep all parts together. Clover checks the headers and the presence of the numbered parts. The model ID is a label, so check the file yourself.
 5. Review the command. The usual settings are `qwen4-standard`, `127.0.0.1:47831`, one slot, 16,384 session tokens and a 4,096 MiB expert cache margin. The separate **Max tokens** setting controls the reply. Choose **Start and connect**.
@@ -107,3 +126,6 @@ Normal Windows runs use `%LOCALAPPDATA%\CloverLab-0.0.6` and share Qt preference
 Files are plaintext. **Save one-shot runs locally** starts on in normal mode and includes the prompt, reasoning if emitted, final answer and hardware information. Turn it off before sending anything you do not want recorded. Saved character chats use a separate SQLite database. Exported cards include character instructions and notes. Local API keys stay in the active client. Diagnostics omit raw engine logs but may include local paths. Check all exports before sharing.
 
 For repeatable checks, supported stream behavior and remaining Windows work, see [Verification](VERIFICATION.md). Older handoffs and the original home test describe earlier candidates.
+
+
+[Apache 2.0](LICENSE) ? [Attribution](NOTICE) ? [Usage notes](DISCLAIMER.md)
