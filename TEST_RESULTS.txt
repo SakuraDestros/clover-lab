@@ -1,0 +1,7 @@
+Clover 0.0.8rc2 | Linux, Python 3.12, offscreen Qt, scripted local servers
+........................................................................ [ 45%]
+........................................................................ [ 91%]
+.............                                                            [100%]
+157 passed in 37.53s
+
+Windows retest pending. No real model used.

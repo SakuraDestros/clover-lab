@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clover-lab"
+version = "0.0.8rc2"
+description = "A cozy local inference-engine laboratory"
+requires-python = ">=3.11"
+dependencies = ["PySide6-Essentials>=6.8", "psutil>=5.9"]
+
+[project.scripts]
+clover-lab = "clover_lab.__main__:main"
+clover-doctor = "clover_lab.doctor:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+clover_lab = ["themes/*.qss"]
