@@ -1,0 +1,29 @@
+QWidget { background: #17201e; color: #d9e7df; font-size: 10.5pt; }
+QMainWindow, QDialog { background: #17201e; }
+QGroupBox { border: 1px solid #344a43; border-radius: 10px; margin-top: 12px; padding: 12px; background: #1d2926; font-weight: 600; }
+QGroupBox::title { subcontrol-origin: margin; left: 12px; padding: 0 5px; color: #bfe4cf; }
+QPushButton { background: #29453b; border: 1px solid #45665a; color: #e6f3ec; border-radius: 8px; padding: 7px 12px; }
+QPushButton:hover { background: #315247; }
+QPushButton:pressed { background: #3a6053; }
+QLineEdit, QPlainTextEdit, QTextEdit, QSpinBox, QDoubleSpinBox, QComboBox, QListWidget { background: #121917; color: #dce9e2; border: 1px solid #3b514a; border-radius: 7px; padding: 5px; selection-background-color: #416e5d; }
+QTabWidget::pane { border: 1px solid #344a43; border-radius: 8px; }
+QTabBar::tab { background: #22302c; color: #bfcfc8; padding: 7px 12px; border-top-left-radius: 7px; border-top-right-radius: 7px; }
+QTabBar::tab:selected { background: #315247; color: #f0f7f3; }
+QHeaderView::section { background: #263632; color: #cfe1d8; padding: 6px; border: 0; border-bottom: 1px solid #3d514b; }
+QTableWidget { background: #121917; color: #dce9e2; border: 1px solid #3b514a; border-radius: 8px; gridline-color: #263632; }
+QStatusBar { background: #22302c; color: #cbd9d2; }
+/* Workbench */
+QScrollArea { border: 0; background: transparent; }
+QLabel, QCheckBox { background: transparent; }
+QLabel#heading { font-size: 16pt; font-weight: 700; color: #C8E9D7; }
+QLabel#caseTitle { font-size: 10.5pt; font-weight: 700; color: #C8E9D7; padding-right: 8px; }
+QLabel#stats { font-size: 10pt; color: #C8E9D7; padding: 2px 0px; }
+QLabel#notice { background: #243F35; color: #C8E9D7; border-radius: 7px; padding: 9px; }
+QLabel#warning { background: #483823; color: #FCE2A9; border-radius: 7px; padding: 8px; }
+QPushButton#primary { background: #94E3BB; color: #102921; border-color: #94E3BB; font-weight: bold; }
+QPushButton#primary:hover { background: #AFEFCE; }
+QPushButton#primary:pressed { background: #74CFAB; }
+QPushButton:disabled, QPushButton#primary:disabled, QLineEdit:disabled, QSpinBox:disabled, QComboBox:disabled {
+    background: #2A3532; color: #899F96; border-color: #2A3532;
+}
+QPlainTextEdit:focus, QLineEdit:focus, QSpinBox:focus, QComboBox:focus, QPushButton:focus { border-color: #94E3BB; }
